@@ -1,47 +1,76 @@
  
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-<title>Mitul's homepage</title>
-<link rel="stylesheet" type="text/css" href="style_mi.css">
-<script src="jquery.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Research | Mitul Islam</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;500;600&display=swap"
+          rel="stylesheet">
 </head>
 
 <body>
 
-<h1> Mitul Islam </h1>
+    <header class="site-header">
+        <nav class="navbar">
 
-<hr class="navbar">
+            <a class="site-name" href="index.html">
+                Mitul Islam
+            </a>
 
-<div class="topnav" id="myTopnav">
-  <a href="index.html">Home</a>
-  <a href="research.html">Research</a>
-  <a href="teaching.html" style="color:blue;">Teaching</a>
-</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
 
-<hr class="navbar">
+                <a href="research.html">Research</a>
+
+                <a href="teaching.html" class="active"
+                   aria-current="page">Teaching</a>
+                <!-- <a href="files/cv.pdf">CV</a> -->
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main class="research-container">
+
+    
+<br>
+<p>
+<h3>Current Teaching</h3>
+I am currently not teaching.
+</p>
+
+
 
 <br>
 
-<h4>Current Teaching</h4><p>I am currently not teaching.</p>
+<h3> Past Teaching </h3>
 
+<p> At <b> Heidelberg University</b>:</p>
+<table>
+    <colgroup>
+    <col style="width:20%">
+    <col style="width:35%">
+    <col style="width:30%">
+    </colgroup>
+    <tr>
+      <td>Summer Semester 2023</td>
+      <td>
+        <a href="https://mitul-islam.github.io/class/matrix_groups_2023/matrix_groups_2023.html">
+        Matrix (Lie) Groups</a> (undergraduate seminar course) </td> 
+     <td> Primary Instructor</td></tr>
+</table>
 
-<h4> Past Teaching Experience </h4>
-<p> At <b> Heidelberg University</b>, I have taught the following
-courses:
-<ul>
-  <li> Summer Semester 2023 (April-July 2023) &nbsp; &nbsp; &nbsp; &nbsp; Undergraduate
-Seminar Course titled <a
-href="https://mitul-islam.github.io/class/matrix_groups_2023/matrix_groups_2023.html">
-Matrix (Lie) Groups</a><br>
-  </li>
-  </ul>
-</p>
+<br>
 
-<p>
- At the <b> University of Michigan</b>, I have taught the following undergraduate courses as the primary instructor. All the courses were taught using the Inquiry Based Learning (IBL) methodology.  
-  </p>
+ <p>At the <b> University of Michigan</b>:</p>
 
 <table>
    <colgroup>
@@ -58,9 +87,22 @@ Matrix (Lie) Groups</a><br>
   <tr><td>Fall 2016</td><td><a href="http://www.math.lsa.umich.edu/courses/105/">Math 105</a> (Pre-calculus)  </td> <td> Primary Instructor</td></tr>
   </table> 
 
-  
 
-  <h4> Outreach Activities </h4>
+  <br>
+
+
+  <h3> Past Learning Seminars</h3>
+
+  At TIFR:
+
+  <p>
+    January - April 2026: <a href="https://mitul-islam.github.io/class/ggt_sem_jan_2026/main_jan2026.html">
+    Learning seminar on cubulations</a>
+  </p>
+
+  <br>
+
+  <h3> Outreach Activities </h3>
   <ul>
     <li> <a
   href="https://mathfest.mathi.uni-heidelberg.de/">Celebrating the Poincare Conjecture </a>  (July 2022) </li>
@@ -82,7 +124,7 @@ Matrix (Lie) Groups</a><br>
 
 
 
-    <h4> Mentoring </h4>
+    <h3> Mentoring </h3>
     <ul>
       <li>Graduate Student Mentor in the Laboratory of Geometry <a
     href="https://sites.lsa.umich.edu/logm/">LOG(M)</a>, University of
@@ -101,26 +143,15 @@ Matrix (Lie) Groups</a><br>
       computational results of the project are on <a href=""https://gitlab.eecs.umich.edu/logm/wi20/entropy-project-outputs">Gitlab</a>.
 
 
+      </ul>
+    </main>
 
-<!----- STAT COUNTER CODE SNIPPET --------->
-
-<!-- Default Statcounter code for My academic webpage on
-GitHub https://mitul-islam.github.io/ -->
-<script type="text/javascript">
-var sc_project=12629462; 
-var sc_invisible=1; 
-var sc_security="486e1efe"; 
-</script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="https://c.statcounter.com/12629462/0/486e1efe/1/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-<!-- End of Statcounter Code -->
+ <footer class="site-footer">
+        <p>
+            &copy; Mitul Islam
+            &middot; School of Mathematics, TIFR
+        </p>
+    </footer>
 
 </body>
 </html>

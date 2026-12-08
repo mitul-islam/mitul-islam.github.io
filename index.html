@@ -1,176 +1,222 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-<title> Mitul's homepage </title>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-<! -----  GOOGLE SITE VERIFICATION meta tag --------->
+    <meta name="description"
+          content="Mitul Islam, Reader in Mathematics at TIFR.
+          Research in differential geometry, geometric group
+          theory and Lie groups.">
 
-<meta name="google-site-verification" content="k1OR9cYqXBHsLihsSyKe3K8Fj5Scp7SYTrij0rGq768" />
+    <title>Mitul Islam | Mathematics</title>
 
-<! ----- HTML CSS style file ----->
+    <link rel="stylesheet" href="style.css">
 
-<link rel="stylesheet" type="text/css" href="style_mi.css">
-<script src="jquery.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com"
+          crossorigin>
 
-<! ----- Styling for vertically aligning image with text ------>
-<style>
-      .container {
-        display: flex;
-        align-items: center;
-        justify-content: center
-      }
-      .text {
-        <! font-size: 20px; >
-           padding-left: 20px;
-           padding-right: 20px;
-      }
-
-</style>
-
-
-
-
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+          rel="stylesheet">
 </head>
 
 <body>
 
+    <!-- Navigation -->
 
-  <h1> Mitul Islam </h1> 
-    
+    <header class="site-header">
+        <nav class="navbar">
 
+            <a class="site-name" href="index.html">
+                Mitul Islam
+            </a>
 
+            <div class="nav-links">
+                <a href="index.html" class="active"
+                   aria-current="page">Home</a>
+                <a href="research.html">Research</a>
+                <a href="teaching.html">Teaching</a>
+                <!-- <a href="files/cv.pdf">CV</a> -->
+            </div>
 
+        </nav>
+    </header>
 
+    <main class="container">
 
-<br>
+        <!-- Introduction -->
 
-<hr class="navbar">
+        <section class="hero">
 
-<div class="topnav" id="myTopnav">
-  <a href="index.html" style="color:blue;">Home</a>
-  <a href="research.html">Research</a>
-  <a href="teaching.html">Teaching</a>
-</div>
+            <div class="hero-text">
 
-<hr class="navbar">
+                <h2>Mitul Islam</h2>
 
-<br>
+                <p class="position">
+                    Reader (tenure-track)
+                </p>
 
-<img src="files/mi_mpi.jpg" class="image" alt="Photo">
+                <p class="affiliation">
+                    Tata Institute of Fundamental Research<br>
+                    Mumbai, India
+                </p>
 
-  <h4> Contact </h4> 
+                <p class="affiliation">
+                    mitul [at] math.tifr.res.in &nbsp; &bull; &nbsp; mitul.islam [at] gmail.com &nbsp; &bull;
+                </p>
 
+                <div class="hero-links">
+                    <a href="files/cv.pdf" class="button">
+                        Curriculum Vitae
+                    </a>
 
-<p> Office: &nbsp; School of Mathematics<br>
-&emsp;&emsp; &emsp; Tata Institute of Fundamental Research (TIFR) <br>
-&emsp;&emsp; &emsp; Dr. Homi Bhabha Road, Navy Nagar, Mumbai 400005,
-India.</p>
+                    <a href="research.html"
+                       class="button button-outline">
+                        Research
+                    </a>
+                </div>
 
- <p>Email: &nbsp; mitul 'at' math.tifr.res.in <br>
-  &emsp; &emsp;&ensp; &nbsp; mitul 'dot' islam 'at' gmail.com</p>
-   
+            </div>
 
-
-
-   	
-
- 
-  
-<h4> About Me </h4>
-
-    <p>
-    I am a tenure-track Reader (that is, Assistant Professor) at the <b>Tata Institute of Fundamental Research </b>
-(<a href="https://mathweb.tifr.res.in/">TIFR</a>) in Mumbai. I
-started at TIFR in August 2025.
-</p>
-
-<p>
-Previously, I have held postdoctoral positions at the
-<b>Max Planck Institute for Mathematics in the Sciences (<a
-href="https://www.mis.mpg.de/">MPI-MiS</a>)</b> (in Wienhard's <a
-    href="https://www.mis.mpg.de/geometry-groups-dynamics">group</a>) and <b>Heidelberg University</b> (in Pozzetti's <a
-href="https://www.mathi.uni-heidelberg.de/~pozzetti/">group</a>). <br>I did my PhD at the <b>University of
-    Michigan</b> with <a
-    href="http://www.math.lsa.umich.edu/~spatzier/">Ralf
-    Spatzier</a>. Before that, I studied at the <b>Indian
-    Statistical Institute</b> and <b>Jadavpur University</b> in
-Kolkata, my hometown.
-</p>
+            <div class="intro-photo">
+                <img src="files/photo_mi.jpg"
+                     alt="Photo">
+            </div>
 
 
-<p> Here's my <a href="/files/cv.pdf">CV</a>. </p>
+        </section>
 
- 
+        <!-- Biography -->
 
+        <section class="section">
 
+            <h2>About me</h2>
 
+            <p>
+                I am a tenure-track Reader (Assistant Professor)
+                at the
+                <a href="https://mathweb.tifr.res.in/">
+                    Tata Institute of Fundamental Research
+                </a>
+                (TIFR) in Mumbai since August 2025.
+            </p>
 
-<h4> Special Announcements</h4>
+            <!--<p>
+                My research interests lie in differential
+                geometry, geometric group theory and discrete subgroups of Lie groups.
+                I am particularly interested in higher-rank geometric structures like convex projective structures.
+            </p>-->
 
+            <p>
+                Previously, I held postdoctoral positions
+                at the
+                <a href="https://www.mis.mpg.de/">
+                    Max Planck Institute for Mathematics
+                    in the Sciences
+                </a>
+                and Heidelberg University, in the groups
+                of Anna Wienhard and Beatrice Pozzetti,
+                respectively.
+            </p>
 
-<h5>&#x2022; <u>TIFR Mathematics Colloquium</u> </h5>
-<p>
-I am co-organizing the Mathematics Colloquium at TIFR along with
-<a href="https://sites.google.com/view/mohanswaminathan/home">Mohan</a>. See the (tentative) speakers' list <a
-href="https://docs.google.com/document/d/1LjyBqhg7nd99kxU9kbCKEhWyTIXc_OevV61ZQkCmwv8/edit?usp=sharing">here</a>.
-</p>
+            <p>
+                I obtained my PhD from the University of
+                Michigan. Before that, I studied at the
+                Indian Statistical Institute and Jadavpur
+                University in Kolkata.
+            </p>
 
-<h5>&#x2022; <u>Stalling's Seminar at TIFR </u> </h5>
-<p>
-In this semester's edition of the Stalling's seminar at TIFR, I am co-organizing a learning seminar on
-cubulations. <a
-href="./class/ggt_sem_jan_2026/main_jan2026.html">Here's</a> the
-seminar webpage. <br><br> All graduate students/postdocs interested in
-geometry/ topology/ dynamics are encouraged to attend.  
-</p>
+        </section>
 
-<h5>&#x2022; <u>Thematic Semester Program at LMSI, Fall 2026</u> (<a
-href="https://sites.google.com/view/lmsi-fall2026/">website</a>)</h5>
-<p>
-In Fall 2026 (July-December 2026), I am co-organizing a semester
-program on <b>"Surface Group Representations"</b> (into higher rank Lie
-groups). It will be at LMSI, a newly-founded math research institute in Mumbai.
-</p>
+        <!-- Announcements -->
 
-<p>
-Applications are open for both postdocs and research
-fellowships (for senior people). Please apply by <b>December 15,
-2025</b> via Mathjobs. 
+        <section class="section">
 
-</p>
+            <h2>News &amp; Activities</h2>
 
- 
-  
+            <div class="news-grid">
 
-<br>
+                <article class="news-card">
 
-<hr>
-Last Updated: January 2026.
+                    <span class="news-category">
+                        Colloquium
+                    </span>
 
+                    <h3>TIFR Mathematics Colloquium</h3>
 
+                    <p>
+                        I am co-organizing the Mathematics
+                        Colloquium at TIFR. See the tentative speakers' list <a href="https://docs.google.com/document/d/1LjyBqhg7nd99kxU9kbCKEhWyTIXc_OevV61ZQkCmwv8/edit?pli=1&tab=t.sxpydg19bnd4"> here</a>.
+                    </p>
 
+                </article>
 
+               
 
-<!----- STAT COUNTER CODE SNIPPET --------->
+                <article class="news-card">
 
-<!-- Default Statcounter code for My academic webpage on
-GitHub https://mitul-islam.github.io/ -->
-<script type="text/javascript">
-var sc_project=12629462; 
-var sc_invisible=1; 
-var sc_security="486e1efe"; 
-</script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="https://c.statcounter.com/12629462/0/486e1efe/1/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-<!-- End of Statcounter Code -->
+                    <span class="news-category">
+                        July – December 2026
+                    </span>
+
+                    <h3>Surface Group Representations</h3>
+
+                    <p>
+                        A thematic semester programme on
+                        surface group representations into
+                        higher-rank Lie groups at LMSI, Mumbai. See the <a href="https://sites.google.com/view/lmsi-fall2026/home">website </a>.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+
+        <section class="section">
+
+            <h2>Contact</h2>
+
+            <div class="contact-grid">
+
+                <div>
+                    <h3>Office</h3>
+
+                    <address>
+                        School of Mathematics<br>
+                        Tata Institute of Fundamental Research<br>
+                        Dr. Homi Bhabha Road, Navy Nagar<br>
+                        Mumbai 400005, India
+                    </address>
+                </div>
+
+                <div>
+                    <h3>Email</h3>
+
+                    <p>
+                        mitul [at] math.tifr.res.in<br>
+                        mitul.islam [at] gmail.com
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>
+            &copy; 2026 Mitul Islam
+            &middot; School of Mathematics, TIFR
+        </p>
+    </footer>
 
 </body>
 </html>
