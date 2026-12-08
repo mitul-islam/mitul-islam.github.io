@@ -15,6 +15,7 @@
     --sans: 'Inter', Arial, sans-serif;
     --page-width: 900px;
     --gutter: 32px;
+    --photo-width: 300px;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { margin: 0; padding: 0; }
@@ -105,7 +106,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 30px 0; }
 .position { font: 300 20px/1.4 var(--serif); color: var(--heading); margin-bottom: 8px; }
 .affiliation { color: var(--muted); line-height: 1.7; margin-bottom: 16px; }
 .research-interests { font-size: 13px; color: var(--muted); margin: 0; }
-.intro-photo img, .hero-photo img {  display: block; width: 320px; height: 240px; object-fit: cover; border-radius: 4px;}
+.intro-photo img, .hero-photo img {   display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 4px;}
 .home-actions, .hero-links, .academic-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; }
 .academic-links { font-size: 14px; }
 .academic-links a + a::before { content: '/'; color: #cbd5e1; margin-right: 10px; }
@@ -173,8 +174,8 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 30px 0; }
     .navbar { flex-direction: column; gap: 10px; padding-block: 16px; }
     .nav-links { justify-content: center; gap: 18px; }
     .container, .home-container, .research-container, .teaching-container { padding-block: 30px 18px; }
-    .home-intro, .hero { grid-template-columns: 1fr; gap: 24px; padding-bottom: 28px; }
-    .intro-photo, .hero-photo { grid-row: 1; width: 170px; margin-inline: auto; }
+    .home-intro, .hero {grid-template-columns: minmax(0, 1fr) var(--photo-width);}
+    .intro-photo, .hero-photo { grid-row: 1; width: 100%; margin-inline: auto; }
     .intro-text, .hero-text { text-align: center; }
     .home-actions, .hero-links, .academic-links { justify-content: center; }
     h2 { font-size: 25px; }
@@ -199,12 +200,7 @@ td, th {
     }
 
     .intro-photo {
-        width: 150px;
+        width: 170px;
         margin: 0 auto;
-    }
-
-    .intro-photo img {
-        width: 100%;
-        height: auto;
     }
 }
