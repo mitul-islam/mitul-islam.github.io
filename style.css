@@ -15,7 +15,6 @@
     --sans: 'Inter', Arial, sans-serif;
     --page-width: 900px;
     --gutter: 32px;
-    --photo-width: 300px;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { margin: 0; padding: 0; }
@@ -106,7 +105,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 30px 0; }
 .position { font: 300 20px/1.4 var(--serif); color: var(--heading); margin-bottom: 8px; }
 .affiliation { color: var(--muted); line-height: 1.7; margin-bottom: 16px; }
 .research-interests { font-size: 13px; color: var(--muted); margin: 0; }
-.intro-photo img, .hero-photo img {   display: block; width: 100%; height: 100%; margin: 0 auto; border-radius: 4px;}
+.intro-photo img, .hero-photo img {   display: block; width: 200px; height: 200px; margin: 0 auto; border-radius: 4px;}
 .home-actions, .hero-links, .academic-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; }
 .academic-links { font-size: 14px; }
 .academic-links a + a::before { content: '/'; color: #cbd5e1; margin-right: 10px; }
